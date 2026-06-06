@@ -1,0 +1,6 @@
+{
+  "name": "Pedro de Ramírez: Spanish Past Tenses",
+  "description": "An interactive, playful Spanish grammar game hosted by Pedro de Ramírez, featuring 6 games, explanations, and practice for Pretérito Imperfecto and Pretérito Perfecto tenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
